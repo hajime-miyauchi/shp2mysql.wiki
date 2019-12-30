@@ -6,8 +6,8 @@ The result looks like this.
 
 # Overview
 
-OS: CentOS Linux release 7.6.1810
-MySQL: 8.0.16
+* OS: CentOS Linux release 7.6.1810
+* MySQL: 8.0.16
 
 Install the tool ( [shp2mysql](https://github.com/hajime-miyauchi/shp2mysql) ).
 
